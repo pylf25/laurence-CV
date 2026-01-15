@@ -1,0 +1,94 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  background: #ddd;
+}
+.cv {
+  width: 900px;
+  margin: 30px auto;
+  display: flex;
+  background: white;
+}
+.left{
+  width: 30%;
+  background: #e6e6e6;
+  padding: 20px;
+}
+.image {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.image img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.section p {
+  font-size: 14px;
+  margin: 6px 0;
+
+}
+.section {
+  margin-top: 25px;
+}
+.section h3 {
+  background: #111;
+  color: white;
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.section ul {
+  list-style: none;
+}
+.section ul li{
+  font-size: 14px;
+  margin: 6px 0;
+}
+.right {
+  width: 70%;
+  padding: 30px;
+}
+.right h1 {
+  font-size: 32px;
+  font-weight: bold;
+}
+.right h2 {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #444;
+}
+p {
+  font-size: 14px;
+  margin: 15px 0 30px;
+}
+.title{
+  background: #111;
+  color: white;
+  padding: 8px 15px;
+  font-size: 15px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+.item {
+  margin-bottom: 20px;
+}
+.item h4 {
+  font-size: 15px;
+  font-weight: bold;
+}
+.item span {
+  font-size: 13px;
+  color: gray;
+}
+.item p {
+  font-size: 14px;
+  margin-top: 5px;
+}
